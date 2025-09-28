@@ -1,0 +1,429 @@
+[
+  {
+    "name": "ICAR- Directorate of Rapeseed-Mustard Research",
+    "lat": 27.0534,
+    "lng": 77.1247,
+    "address": "Sewar, Bharatpur-321 303, Rajasthan, India",
+    "contact": "+91-9414714433"
+  },
+  {
+    "name": "Central Arid Zone Research Institute",
+    "lat": 26.2389,
+    "lng": 73.0243,
+    "address": "Jodhpur 342 003, Rajasthan, India",
+    "contact": "+91-9649652120"
+  },
+  {
+    "name": "ICAR-Central Institute for Arid Horticulture",
+    "lat": 28.0225,
+    "lng": 73.3119,
+    "address": "P.O. Beechwal Industrial Area, Sri Ganganagar Highway, Beechwal, Bikaner-334006, Rajasthan, India",
+    "contact": "+91-9460616489"
+  },
+  {
+    "name": "Regional Station of Indian Institute of Soil & Water Conservation, Kota",
+    "lat": 25.2138,
+    "lng": 75.8578,
+    "address": "Dadwara, Kota-324002, Rajasthan, India",
+    "contact": "+91-7728979579"
+  },
+  {
+    "name": "ICAR- National Bureau of Soil Survey and Land Use Planning, Udaipur",
+    "lat": 24.5854,
+    "lng": 73.7119,
+    "address": "Bohra Ganeshji Road, University Campus, Udaipur-313001, Rajasthan, India",
+    "contact": "+91-9414758088"
+  },
+  {
+    "name": "ICAR Research Complex for Eastern Region",
+    "lat": 25.5941,
+    "lng": 85.1376,
+    "address": "ICAR Research Complex for Eastern Region, Patna, Bihar, India",
+    "contact": "0612-2223962"
+  },
+  {
+    "name": "Maize Research Centre, ANGRAU",
+    "lat": 17.3616,
+    "lng": 78.4747,
+    "address": "Rajendra Nagar, Hyderabad, Telangana, India",
+    "contact": "+91-8447292164"
+  },
+  {
+    "name": "ICAR-Indian Institute of Oilseeds Research",
+    "lat": 17.3297,
+    "lng": 78.4194,
+    "address": "Rajendranagar, Hyderabad, Telangana-500030, India",
+    "contact": "+91-9966886710"
+  },
+  {
+    "name": "Central Research Institute for Dryland Agriculture (CRIDA)",
+    "lat": 17.3619,
+    "lng": 78.5010,
+    "address": "Saidabad P.O., Santoshnagar, Hyderabad-500059, Telangana, India",
+    "contact": "+91-9849849864"
+  },
+  {
+    "name": "ICAR-Indian Institute of Rice Research",
+    "lat": 17.3297,
+    "lng": 78.4194,
+    "address": "Rajendranagar, Hyderabad, Telangana-500030, India",
+    "contact": "040-24591218"
+  },
+  {
+    "name": "Indian Institute of Maize Research, Delhi",
+    "lat": 28.6139,
+    "lng": 77.2090,
+    "address": "New Delhi, Delhi, India",
+    "contact": "+91-8447292164"
+  },
+  {
+    "name": "ICAR- National Bureau of Soil Survey and Land Use Planning, Delhi",
+    "lat": 28.6139,
+    "lng": 77.2090,
+    "address": "IARI Campus, NTC Building, New Delhi-110012, India",
+    "contact": "+91-9818141358"
+  },
+  {
+    "name": "Division of Soil Science, Indian Agricultural Research Institute",
+    "lat": 28.6411,
+    "lng": 77.1584,
+    "address": "Indian Agricultural Research Institute, New Delhi, India",
+    "contact": "+91-9953287622"
+  },
+  {
+    "name": "Division of Environmental Science and Climate Resilient Agriculture",
+    "lat": 28.6139,
+    "lng": 77.2090,
+    "address": "Indian Agricultural Research Institute, New Delhi, India",
+    "contact": "011-25842454"
+  },
+  {
+    "name": "Central Institute of Temperate Horticulture",
+    "lat": 34.0837,
+    "lng": 74.7973,
+    "address": "Old Air Field Rangreth, Srinagar-190007, Jammu & Kashmir, India",
+    "contact": "+91-9419159744"
+  },
+  {
+    "name": "Regional Station, CITH, Mukteshwar",
+    "lat": 29.3548,
+    "lng": 79.6441,
+    "address": "Mukteshwar, Nainital-263138, Uttarakhand, India",
+    "contact": "+91-7409660064"
+  },
+  {
+    "name": "Indian Institute of Soil & Water Conservation, Dehradun",
+    "lat": 30.3165,
+    "lng": 78.0322,
+    "address": "218, Kaulagarh Road, Dehradun-248195, Uttarakhand, India",
+    "contact": "+91-9897752659"
+  },
+  {
+    "name": "Vivekanand Parvatiya Krishi Anusandhan Sansthan",
+    "lat": 29.5999,
+    "lng": 79.6625,
+    "address": "Hawalbag, Almora, Uttarakhand, India",
+    "contact": "05962-230208"
+  },
+  {
+    "name": "ICAR- Central Coastal Agricultural Research Institute",
+    "lat": 15.4233,
+    "lng": 73.9111,
+    "address": "Old Goa-403402, Goa, India",
+    "contact": "+91-8806776842"
+  },
+  {
+    "name": "ICAR- Central Tuber Crops Research Institute",
+    "lat": 8.5228,
+    "lng": 76.9528,
+    "address": "Sreekariyam, Thiruvananthapuram-695017, Kerala, India",
+    "contact": "+91-9446324298"
+  },
+  {
+    "name": "ICAR-Central Plantation Crops Research Institute",
+    "lat": 10.7949,
+    "lng": 76.2540,
+    "address": "Kasaragod, Kerala, India",
+    "contact": "+91-9446535932"
+  },
+  {
+    "name": "ICAR-Indian Institute of Spices Research",
+    "lat": 11.2842,
+    "lng": 75.7802,
+    "address": "Marikunnu PO, Kozhikode-673012, Kerala, India",
+    "contact": "+91-9446163644"
+  },
+  {
+    "name": "ICAR- Central Tuber Crops Research Institute, Regional Centre",
+    "lat": 20.2961,
+    "lng": 85.8445,
+    "address": "Dumduma (PO), Bhubaneshwar-751019, Odisha, India",
+    "contact": "+91-9437018169"
+  },
+  {
+    "name": "ICAR-Indian Institute of Water Management",
+    "lat": 20.2961,
+    "lng": 85.8445,
+    "address": "Chandrasekharpur, Bhubaneswar-751023, Odisha, India",
+    "contact": "+91-9437555568"
+  },
+  {
+    "name": "National Rice Research Institute",
+    "lat": 20.4625,
+    "lng": 85.9451,
+    "address": "Cuttack-753006, Odisha, India",
+    "contact": "0671-2367757"
+  },
+  {
+    "name": "ICAR-IIWBR",
+    "lat": 29.6831,
+    "lng": 79.9248,
+    "address": "Karnal-132001, Haryana, India",
+    "contact": "+91-941636155"
+  },
+  {
+    "name": "Central Soil Salinity Research Institute, Karnal",
+    "lat": 29.6831,
+    "lng": 79.9248,
+    "address": "Karnal-132001, Haryana, India",
+    "contact": "0184-2209310"
+  },
+  {
+    "name": "ICAR-Directorate of Medicinal and Aromatic Plants Research",
+    "lat": 22.5514,
+    "lng": 72.9555,
+    "address": "Boriavi, Anand-387310, Gujarat, India",
+    "contact": "+91-9099734660"
+  },
+  {
+    "name": "ICAR- Central Soil Salinity Research Institute, Regional Research Station, Bharuch",
+    "lat": 21.7245,
+    "lng": 73.0271,
+    "address": "Zadeshwar Road, Maktampur P.O., Bharuch-392012, Gujarat, India",
+    "contact": "+91-9428213936"
+  },
+  {
+    "name": "ICAR-Directorate of Groundnut Research",
+    "lat": 21.5218,
+    "lng": 70.4577,
+    "address": "Junagadh-362001, Gujarat, India",
+    "contact": "0285-2673041"
+  },
+  {
+    "name": "ICAR-NRC on Pomegranate",
+    "lat": 17.6710,
+    "lng": 75.9102,
+    "address": "Kegaon, Solapur-413255, Maharashtra, India",
+    "contact": "+91-9730872321"
+  },
+  {
+    "name": "ICAR-Central Citrus Research Institute",
+    "lat": 21.1458,
+    "lng": 79.0882,
+    "address": "Nagpur-440033, Maharashtra, India",
+    "contact": "+91-9890609657"
+  },
+  {
+    "name": "ICAR-National Research Centre for Grapes",
+    "lat": 18.4695,
+    "lng": 73.8499,
+    "address": "Manjri Farm P.O., Pune-412307, Maharashtra, India",
+    "contact": "020-26956040"
+  },
+  {
+    "name": "National Bureau of Soil Survey and Land Use Planning, Nagpur",
+    "lat": 21.1458,
+    "lng": 79.0882,
+    "address": "Amravati Road, Nagpur-440033, Maharashtra, India",
+    "contact": "+91-9421748293"
+  },
+  {
+    "name": "ICAR- Central Institute for Cotton Research, Nagpur",
+    "lat": 21.1458,
+    "lng": 79.0882,
+    "address": "Nagpur, Maharashtra, India",
+    "contact": "+91-9421660322"
+  },
+  {
+    "name": "National Institute of Abiotic Stress Management",
+    "lat": 18.6375,
+    "lng": 73.8123,
+    "address": "Baramati, Maharashtra, India",
+    "contact": "02112-254055"
+  },
+  {
+    "name": "Regional Station of Indian Institute of Soil & Water Conservation, Udhagamandalam",
+    "lat": 11.4072,
+    "lng": 76.6963,
+    "address": "Fernhill P.O., Udhagamandalam-643004, Tamil Nadu, India",
+    "contact": "+91-9790445504"
+  },
+  {
+    "name": "Central Soil Salinity Research Institute, Lucknow",
+    "lat": 26.8467,
+    "lng": 80.9462,
+    "address": "Old Jail Road, Dilkusha P.O., Lucknow-226002, Uttar Pradesh, India",
+    "contact": "+91-9451990546"
+  },
+  {
+    "name": "ICAR-Indian Institute of Pulses Research",
+    "lat": 26.4499,
+    "lng": 80.2317,
+    "address": "Kalyanpur, Kanpur-208024, Uttar Pradesh, India",
+    "contact": "+91-8765860963"
+  },
+  {
+    "name": "ICAR- Indian Institute of Sugarcane Research",
+    "lat": 26.8467,
+    "lng": 80.9462,
+    "address": "Lucknow-226002, Uttar Pradesh, India",
+    "contact": "+91-9473607040"
+  },
+  {
+    "name": "Regional Station, Central Potato Research Institute, Modipuram",
+    "lat": 29.0560,
+    "lng": 77.5667,
+    "address": "Modipuram, Meerut-250110, Uttar Pradesh, India",
+    "contact": "+91-9410494656"
+  },
+  {
+    "name": "ICAR-Indian Institute of Farming System Research",
+    "lat": 29.0560,
+    "lng": 77.5667,
+    "address": "Meerut-250110, Uttar Pradesh, India",
+    "contact": "+91-9450068380"
+  },
+  {
+    "name": "ICAR-Indian Institute of Vegetable Research",
+    "lat": 25.3176,
+    "lng": 82.9739,
+    "address": "Jakhini, Varanasi-221305, Uttar Pradesh, India",
+    "contact": "+91-9455387129"
+  },
+  {
+    "name": "Central Institute of Subtropical Horticulture",
+    "lat": 26.7550,
+    "lng": 80.8800,
+    "address": "Lucknow, Uttar Pradesh, India",
+    "contact": "0522-2841022"
+  },
+  {
+    "name": "Regional Station of Indian Institute of Soil & Water Conservation, Bellary",
+    "lat": 15.1436,
+    "lng": 76.9411,
+    "address": "Bellary-583104, Karnataka, India",
+    "contact": "+91-9901277246"
+  },
+  {
+    "name": "ICAR- National Bureau of Soil Survey and Land Use Planning, Bangalore",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "address": "Hebbal, Bangalore-560024, Karnataka, India",
+    "contact": "+91-9448738297"
+  },
+  {
+    "name": "Indian Institute of Horticultural Research",
+    "lat": 13.1069,
+    "lng": 77.4140,
+    "address": "Hessarghatta, Bangalore, Karnataka, India",
+    "contact": "080-28466353"
+  },
+  {
+    "name": "Regional Station of Indian Institute of Soil & Water Conservation, Chandigarh",
+    "lat": 30.7333,
+    "lng": 76.7794,
+    "address": "Sector 27-A, Chandigarh-160019, India",
+    "contact": "+91-9463795624"
+  },
+  {
+    "name": "Directorate of Weed Research, Jabalpur",
+    "lat": 23.1815,
+    "lng": 79.9864,
+    "address": "Jabalpur-482004, Madhya Pradesh, India",
+    "contact": "+91-9926715757"
+  },
+  {
+    "name": "Indian Institute of Soil Science",
+    "lat": 23.2599,
+    "lng": 77.4126,
+    "address": "Berasia Road, Bhopal, Madhya Pradesh, India",
+    "contact": "+91-9811733465"
+  },
+  {
+    "name": "ICAR- National Bureau of Soil Survey and Land Use Planning, Jorhat",
+    "lat": 26.7470,
+    "lng": 94.2037,
+    "address": "Jamuguri Road, Jorhat-785004, Assam, India",
+    "contact": "+91-8811080718"
+  },
+  {
+    "name": "ICAR- National Bureau of Soil Survey and Land Use Planning, Kolkata",
+    "lat": 22.5726,
+    "lng": 88.3639,
+    "address": "Salt Lake City, Kolkata-700091, West Bengal, India",
+    "contact": "+91-9433350117"
+  },
+  {
+    "name": "Central Soil Salinity Research Institute, Canning Town",
+    "lat": 22.1625,
+    "lng": 88.6656,
+    "address": "Canning Town-743329, West Bengal, India",
+    "contact": "+91-9433077213"
+  },
+  {
+    "name": "ICAR- Central Research Institute for Jute and Allied Fibres",
+    "lat": 22.7595,
+    "lng": 88.3677,
+    "address": "Barrackpore, Kolkata, West Bengal, India",
+    "contact": "033-25356124"
+  },
+  {
+    "name": "ICAR-Central Tobacco Research Institute",
+    "lat": 17.0057,
+    "lng": 81.7798,
+    "address": "Rajahmundry-533105, Andhra Pradesh, India",
+    "contact": "+91-9440333480"
+  },
+  {
+    "name": "Agricultural Research Station, Utukur",
+    "lat": 14.4674,
+    "lng": 78.8241,
+    "address": "Utukur-516003, YSR Kadapa Dist, Andhra Pradesh, India",
+    "contact": "+91-7416467796"
+  },
+  {
+    "name": "Agricultural Research Station, Anantapur",
+    "lat": 14.6819,
+    "lng": 77.5999,
+    "address": "Anantapur-515001, Andhra Pradesh, India",
+    "contact": "+91-7702843625"
+  },
+  {
+    "name": "Regional Agricultural Research Station, Lam",
+    "lat": 16.3067,
+    "lng": 80.4369,
+    "address": "Guntur Dist-522034, Andhra Pradesh, India",
+    "contact": "+91-9848365697"
+  },
+  {
+    "name": "Regional Agricultural Research Station, Anakapalle",
+    "lat": 17.6910,
+    "lng": 83.0007,
+    "address": "Anakapalle, Visakhapatnam Dist-531001, Andhra Pradesh, India",
+    "contact": "+91-9989625216"
+  },
+  {
+    "name": "Regional Agricultural Research Station, Maruteru",
+    "lat": 16.8025,
+    "lng": 81.5906,
+    "address": "West Godavari Dist-534122, Andhra Pradesh, India",
+    "contact": "+91-9491295568"
+  },
+  {
+    "name": "ICAR Research Complex for NEH Region",
+    "lat": 25.5788,
+    "lng": 91.8933,
+    "address": "Umiam, Meghalaya, India",
+    "contact": "0364-2570257"
+  }
+]
